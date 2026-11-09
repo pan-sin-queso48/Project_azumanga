@@ -30,6 +30,12 @@ Muchas gracias a todos ustedes, me animan a seguir adelante
 - @Alfvt7nf
 - @Catbanana23
 - @MikeYao248
+- @Yokki_387526
+- @GJune93596
+- @FilipinoBruh
+- @sakakidaily
+- @preston91894026
+- @Allsphinx850222
 
 > Si quieres aparecer aqui puedes seguir en Twitter o mostrarme que instalaste mi proyecto 
 
