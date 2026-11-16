@@ -13,32 +13,6 @@ Tambien incluye algun que otra imagen, fondo o referencia de Yotsuba&!, otra obr
 Hola a todos, quiero decir que se animen a probar esto si es que es de su interés, no se avergüenze solo porque el entorno tiene colores como el rosa, los colores no tienen género y yo solo tome de la paleta de colores de azumanga daioh
 Este proyecto lo hago con amor y para tener algo que compartir para la comunidad de azumanga daioh, aunque tal vez no muchos lo utilicen, agrdeseria a cada uno de los que usarían esto
 
-
-## Agradecimientos 
-Quiero dar la gracias a las siguientes personas que me han seguido por Twitter. 
-Muchas gracias a todos ustedes, me animan a seguir adelante 
-- @osakagura4life
-- @Brusito110_
-- @KonekNoneco
-- @BarriosSan52635
-- @astarykasuga
-- @Ales1t0sDos
-- @nobodyfornowig
-- @GabrielRui19891
-- @IF_Twutter
-- @4T4T4Z
-- @Alfvt7nf
-- @Catbanana23
-- @MikeYao248
-- @Yokki_387526
-- @GJune93596
-- @FilipinoBruh
-- @sakakidaily
-- @preston91894026
-- @Allsphinx850222
-
-> Si quieres aparecer aqui puedes seguir en Twitter o mostrarme que instalaste mi proyecto 
-
 ## ⚠️ Notas importantes antes de usar
 
 - **Aviso para nuevos:** siendo sincero, como si te enseñan un bebè y dices esta bien bonito y en tu mente no piensas eso es que no estas siendo sincero; pero ya hablando en serio, hyprland es es un compocitor de wayland, en palabras que puedan entender es que su principal funcion es organizar automaticamente las ventanas en mosaico, por eso si eres nuevo usando hyprland le des una visita a la pagina oficial de hyprland `https://wiki.hypr.land/, y si eres nuevo en linux te recomiendo aprender lo basico de arch https://wiki.archlinux.org/title/Main_page, y aunque sea para sobrevivir hasta aprender mas de arch, le recomiendo a que aprendas a usar pacman
@@ -95,3 +69,40 @@ Un menu es para control de multimedia y el otro es un powermenu
 - **Instalador autamatico:** He creado archivo instalador que mueve las carpetas, scripts y archivos a donde deben ir
 
 >Para un poco mas de informacion sobre estos dos, puedes ver en el README de la rama experimental
+
+## Agradecimientos 
+Quiero dar la gracias a las siguientes personas que me han seguido por Twitter. 
+Muchas gracias a todos ustedes, me animan a seguir adelante 
+- @osakagura4life
+- @Brusito110_
+- @KonekNoneco
+- @BarriosSan52635
+- @astarykasuga
+- @Ales1t0sDos
+- @nobodyfornowig
+- @GabrielRui19891
+- @IF_Twutter
+- @4T4T4Z
+- @Alfvt7nf
+- @Catbanana23
+- @MikeYao248
+- @Yokki_387526
+- @GJune93596
+- @FilipinoBruh
+- @sakakidaily
+- @preston91894026
+- @Allsphinx850222
+- @AleAnimsxdDx
+- @Naturelover380
+- @0oo_ego_oo0
+- @Nodiizotten
+- @JorgeLu18452332
+- @AstelFaz
+- @tamago_noctis
+- @avoriatox
+- @vicentetamayo11
+- @Smmmmoth
+- @Tolkytyil
+- @SeguraYeikob
+
+> Si quieres aparecer aqui puedes seguir en Twitter o mostrarme que instalaste mi proyecto 
