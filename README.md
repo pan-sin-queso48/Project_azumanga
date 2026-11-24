@@ -44,6 +44,9 @@ El repositorio incluye un script en Bash llamado `cambiar_fondo.sh` que se encar
 - Si eres el autor de alguna de las imágenes y deseas que sea retirada del repositorio, por favor abre un *Issue* o ponte en contacto conmigo y la eliminaré de inmediato.
 
 ## Funcion de mpv
+
+> **ADVERTENCIA:** Por ahora los scripts de las playlists estan dando alunos problemas de reproduccion en algunas canciones
+
 Si quieres escuchar música sin tener que abrir el navegador. He preparado una configuración de mpv para que puedan escuchar música en modo aleatorio y solo oprimiendo `super + Y` o `super + U`. Con dos playlist, una es mi playlist de lo que a mí me gusta, y la otra es para darle más ambiente al escritorio, con músicas japonesas de mi selección y gusto, pero si quieres escuchar de tu propia playlist puedes modificar  uno de los dos archivos en donde trae el script, cambia el URL de la playlist que ya está por el URL de tu playlist
 Tambien con el archivo `azu.sh` sirve para reproducir una playlist de los capitulos de Azumanga Daioh (subtitulada al español) con el atajo `super + Z`
 ![mpv](assets/algo4.png)
@@ -104,5 +107,41 @@ Muchas gracias a todos ustedes, me animan a seguir adelante
 - @Smmmmoth
 - @Tolkytyil
 - @SeguraYeikob
+- @UnDesconosido07
+- @junejuneste
+- @juanquu_
+- @lautireservaa21
+- @Kemin8A
+- @DiegoAndre51302
+- @DegeroDawgust
+- @sportssukiclub
+- @gatosnegro45060
+- @Regtatus29715
+- @CpDeveloper
+- @AQuacksitoD
+- @amv_kersed
+- @lanzaguisos
+- @YoNoSerReal
+- @pablam64
+- @sebasxD67pro
+- @LouisVsCapcom
+- @lyan_surrealist
+- @hitome_thetan
+- @ignafencio
+- @ochakonakahara
+- @KevinSaturn64
+- @Yuno444672
+- @_shy_soul
+- @Wzojar_20
+- @JCM_Scratch
+- @Iceblood044331
+- @CtrlshitfaltB
+- @Nayuwu67
+- @Dooge_09
+- @SaikeR999
+- @MSubmarino
+- @I_AM_SINISTERRR
+- @jorge_herr51401
+
 
 > Si quieres aparecer aqui puedes seguir en Twitter o mostrarme que instalaste mi proyecto 
