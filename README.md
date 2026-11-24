@@ -142,6 +142,10 @@ Muchas gracias a todos ustedes, me animan a seguir adelante
 - @MSubmarino
 - @I_AM_SINISTERRR
 - @jorge_herr51401
-
+- @Okita_4902
+- @idolgaze
+- @dakagurazu__
+- @Joma_Sen1010
+- @sakutakin0
 
 > Si quieres aparecer aqui puedes seguir en Twitter o mostrarme que instalaste mi proyecto 
