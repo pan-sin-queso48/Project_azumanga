@@ -147,5 +147,9 @@ Muchas gracias a todos ustedes, me animan a seguir adelante
 - @dakagurazu__
 - @Joma_Sen1010
 - @sakutakin0
+- @acheveseta
+- @Lucaslbt2000
+- @raquiyas
+- @Rande_X 
 
 > Si quieres aparecer aqui puedes seguir en Twitter o mostrarme que instalaste mi proyecto 
