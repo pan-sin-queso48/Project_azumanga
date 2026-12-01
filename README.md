@@ -151,5 +151,16 @@ Muchas gracias a todos ustedes, me animan a seguir adelante
 - @Lucaslbt2000
 - @raquiyas
 - @Rande_X 
+- @TaroKitano96
+- @PandyShoeS
+- @nerideer
+- @OguiriLARP
+- @c4mbalache
+- @X3RO999
+- @Gress78910
+- @Angelc58201876
+- @DanPvsV
+- @AdrianRome28327
+- @Hukl2513
 
 > Si quieres aparecer aqui puedes seguir en Twitter o mostrarme que instalaste mi proyecto 
